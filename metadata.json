@@ -1,0 +1,6 @@
+{
+  "name": "Lumière Dental",
+  "description": "Precision Dentistry. Beautifully Delivered. Dark luxury dental clinic website with interactive smile transformation slider, multi-page navigation, and appointment request system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
